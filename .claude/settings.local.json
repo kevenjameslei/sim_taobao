@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /e/repos/8套源码—WeX5移动开发云/仿淘宝/taobao -maxdepth 2 -type f -name README* -o -name *.md -o -name package.json -o -name Makefile)",
+      "Bash(find /e/repos/8套源码—WeX5移动开发云/仿淘宝/taobao -type f \\\\\\(-name *.json -o -name *.config -o -name *.xml -o -name Makefile -o -name *.gradle \\\\\\))",
+      "Bash(wc:*)"
+    ]
+  }
+}
